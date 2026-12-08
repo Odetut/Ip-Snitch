@@ -59,7 +59,7 @@ def SendMessage(IP,Username):
     Response = requests.post(
         WebhookURL,
         json = {
-            "content": f"🟢Server online!\n🛜IP: `{IP}`\n👤Username: `{Username}`"
+            "content": f"🟢 Server online!\n🛜 IP: `{IP}`\n👤 Username: `{Username}`"
         },
         timeout= 15
     )
