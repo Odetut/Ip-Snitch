@@ -33,7 +33,7 @@ def FetchIP():
                 LastIP = IP
                 return IP
 
-    return False
+    return None
 
     
                 
@@ -74,9 +74,11 @@ def Main():
         Username = GetUsername()
         SendMessage(IP,Username)
         FailCount = 0
-    else:
+    elif IP is None:
         FailCount += 1
         print("Failed to fetch IP address.")
+    
+        
 
     
 
